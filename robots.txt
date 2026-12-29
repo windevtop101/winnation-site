@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://winnation.org.uk/sitemap.xml

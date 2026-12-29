@@ -1,0 +1,15 @@
+/* Additions for the static site only (everything else is the app's own site.css). */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.static-h1{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,44px);line-height:1.15;margin:.3em 0 .4em;text-wrap:balance}
+.static-intro{max-width:62ch;font-size:1.05rem;line-height:1.6}
+.static-band{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;padding-block:28px}
+.static-band h2{font-family:'Playfair Display',serif;margin:.2em 0;max-width:30ch;text-wrap:balance}
+.reader-signup{border-top:1px solid rgba(201,162,77,.35);margin-top:40px}
+.static-list{display:grid;gap:10px;padding-left:1.2em;line-height:1.5}
+.static-card{display:grid;gap:14px;padding:24px;border:1px solid rgba(201,162,77,.35);border-radius:14px;background:rgba(255,255,255,.03)}
+.static-card img{width:100%;height:auto;border-radius:10px}
+.static-wide{justify-self:stretch;text-align:center}
+.static-rule{height:1px;background:rgba(201,162,77,.3)}
+.static-prose{padding-block:48px;line-height:1.7}
+.static-prose p{max-width:68ch}
+
